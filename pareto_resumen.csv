@@ -1,0 +1,7 @@
+Objetivos,Conjunto,NumCandidatos,NumNoDominados,IDs
+Coste medio - Jmax,Todos,26,11,"-8,-7,-6,-5,-4,21,15,14,8,7,1"
+Coste medio - Jmax,SR + IL,21,6,"21,15,14,8,7,1"
+Coste pico - Jmax,Todos,26,6,"21,15,14,8,7,1"
+Coste pico - Jmax,SR + IL,21,6,"21,15,14,8,7,1"
+Coste medio - JEmax - JUmax,Todos,26,11,"-8,-7,-6,-5,-4,21,15,14,8,7,1"
+Coste medio - JEmax - JUmax,SR + IL,21,6,"21,15,14,8,7,1"
