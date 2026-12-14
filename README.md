@@ -4,7 +4,7 @@ Supplementary code and data for the article:
 
 > J. V. Roig Roig, J. M. Salt Ducaju and J. Salt Llobregat, "Interlaced Implementation of Robust Controllers for Lateral Guidance in Autonomous Ground Vehicles: A Study of Dynamic Partitioning Criteria", *Applied Sciences*, 2026, 16 (manuscript ID: applsci-4718040). DOI: [TO COMPLETE when assigned by MDPI]
 
-Repository: <https://github.com/jvroig2/InterlacingVehicleAppliedSciences>
+Repository: <https://github.com/jvroig2/InterlacingVehicle_AppliedSciences>
 
 ## 1. Overview
 
