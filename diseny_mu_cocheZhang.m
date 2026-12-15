@@ -22,6 +22,7 @@ A1=m*a*Caf;
 a2=l*Caf*Car;
 A2=a2;
 B1=m*Iz;
+b2=Iz*(Caf+Car)+m*((a^2)*Caf+(b^2)*Car);
 B2=b2;
 B3=(Caf*Car)*(l^2)+(m*vx*vx*(b*Car-a*Caf));
 
